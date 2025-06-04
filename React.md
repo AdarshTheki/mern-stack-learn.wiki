@@ -1,5 +1,3 @@
-# Getting Started with Create React App
-
 ## Feature in React:
 
 -   Component-based architecture
@@ -10,22 +8,16 @@
 -   React hooks
 -   Performance optimization
 
-**Install `Node.js:`** React.js is built on top of Node.js, so you'll need to install it first.
+    **Install `Node.js:`** React.js is built on top of Node.js, so you'll need to install it first.
 
-```bash
-    npm install -g create-react-app
-    create-react-app my-app
-    cd my-app
-    npm start
-```
+    ```bash
+       npm install -g create-react-app
+       create-react-app my-app
+       cd my-app
+       npm start
+    ```
 
-# React Interview Questions & Answers
-
-### Downloading PDF Formats
-
-You can download the PDF and Epub version of this repository from the latest run on the [actions tab](https://github.com/AdarshTheki/React-Development/actions).
-
-### Table of Contents
+### Table of React Interview Questions & Answers
 
 | No. | Questions                                                                                                                                                                                                                        |
 | --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -366,7 +358,6 @@ You can download the PDF and Epub version of this repository from the latest run
 | 328 | [How do you get redux scaffolding using create-react-app?](#how-do-you-get-redux-scaffolding-using-create-react-app)                                                                                                             |
 | 329 | [What are React Server components?](#what-are-react-server-components)                                                                                                                                                           |
 
-## Core React
 
 1.  ### What is React?
 
