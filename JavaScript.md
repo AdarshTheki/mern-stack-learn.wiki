@@ -1,6 +1,6 @@
-## Javascript:
+### JavaScript:
 
--   **Define:** Javascript is a High-level, Interpreter, single thread language.
+-   **Define:** JavaScript is a High-level, Interpreter, single thread language.
 -   **Character:** scripting & interpreter language, dynamic typing, prototype base object oriented programming.
 -   **Usage:** primary used client side, enhanced web page, server side web dev with node.js or mobile app.
 -   **Differ with JAVA:** Main used standalone application, Mobile app(android), multi-thread, statically typing language.
@@ -51,7 +51,7 @@ Compare Operator : **==** is compare value, **===** compare both value & Datatyp
 
 ### Object:
 
-Object is a collection of data & properties with key/ value formate.
+Object is a collection of data & properties with key/ value format.
 
 -   Object Literal,
 -   Constructor Object
