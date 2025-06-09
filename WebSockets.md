@@ -43,15 +43,16 @@ app.use(cors());
 
 // 🔥 socket.io logic
 io.on('connection', (socket) => {
-  console.log('✅ Client connected:', socket.id);  // io.on
+  console.log('✅ Client connected:', socket.id); // io.on
 
-  socket.on('message', (data) => {                 // socket.on
+  socket.on('message', (data) => {
+    // socket.on
     console.log('📩 Message received:', data);
-    io.emit('message', data);                      // io.emit
+    io.emit('message', data); // io.emit
   });
 
   socket.on('disconnect', () => {
-    console.log('❌ Disconnected:', socket.id);     // socket.on (disconnect)
+    console.log('❌ Disconnected:', socket.id); // socket.on (disconnect)
   });
 });
 
@@ -87,7 +88,7 @@ const Chat = () => {
   useEffect(() => {
     // socket.on (listen for message)
     socket.on('message', (data) => {
-      setChat(prev => [...prev, data]);
+      setChat((prev) => [...prev, data]);
     });
 
     // socket.off (cleanup)
@@ -97,14 +98,16 @@ const Chat = () => {
   }, []);
 
   const sendMessage = () => {
-    socket.emit('message', msg);  // socket.emit
+    socket.emit('message', msg); // socket.emit
     setMsg('');
   };
 
   return (
     <div>
-      {chat.map((m, i) => <p key={i}>{m}</p>)}
-      <input value={msg} onChange={e => setMsg(e.target.value)} />
+      {chat.map((m, i) => (
+        <p key={i}>{m}</p>
+      ))}
+      <input value={msg} onChange={(e) => setMsg(e.target.value)} />
       <button onClick={sendMessage}>Send</button>
     </div>
   );
@@ -119,8 +122,8 @@ export default Chat;
 
 ### ✅ `io.on('connection', callback)`
 
-* Used on the **server**
-* Called when a client connects
+- Used on the **server**
+- Called when a client connects
 
 ```js
 io.on('connection', (socket) => {
@@ -132,8 +135,8 @@ io.on('connection', (socket) => {
 
 ### ✅ `socket.on('eventName', callback)`
 
-* Listen for a custom event
-* Works both client-side and server-side
+- Listen for a custom event
+- Works both client-side and server-side
 
 ```js
 socket.on('message', (data) => {
@@ -145,7 +148,7 @@ socket.on('message', (data) => {
 
 ### ✅ `socket.emit('eventName', data)`
 
-* Send an event with optional data
+- Send an event with optional data
 
 ```js
 socket.emit('message', 'Hello from client');
@@ -155,7 +158,7 @@ socket.emit('message', 'Hello from client');
 
 ### ✅ `socket.broadcast.emit(...)`
 
-* Send event to **all clients except the sender**
+- Send event to **all clients except the sender**
 
 ```js
 socket.broadcast.emit('userJoined', socket.id);
@@ -165,7 +168,7 @@ socket.broadcast.emit('userJoined', socket.id);
 
 ### ✅ `io.emit(...)`
 
-* Send event to **all connected clients**
+- Send event to **all connected clients**
 
 ```js
 io.emit('announcement', 'New user joined!');
@@ -175,7 +178,7 @@ io.emit('announcement', 'New user joined!');
 
 ### ✅ `socket.off('eventName')`
 
-* Unsubscribe from an event
+- Unsubscribe from an event
 
 ```js
 socket.off('message');
@@ -185,7 +188,7 @@ socket.off('message');
 
 ### ✅ `socket.join('roomId')` + `io.to('roomId').emit(...)`
 
-* Useful for private/group chat
+- Useful for private/group chat
 
 ```js
 socket.join('room1');
@@ -193,4 +196,3 @@ io.to('room1').emit('message', 'Room 1 message');
 ```
 
 ---
-

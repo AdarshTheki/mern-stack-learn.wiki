@@ -10,13 +10,13 @@
 
 ### Pages Directory vs. App Directory
 
--   **Pages Directory**
+- **Pages Directory**
 
-    The `pages` directory in Next.js has been the traditional method for defining routes in a Next.js application. Each file within the `pages` directory corresponds directly to a route. For example, `pages/index.js` corresponds to the root route (`/`), and `pages/about.js` corresponds to the `/about` route.
+  The `pages` directory in Next.js has been the traditional method for defining routes in a Next.js application. Each file within the `pages` directory corresponds directly to a route. For example, `pages/index.js` corresponds to the root route (`/`), and `pages/about.js` corresponds to the `/about` route.
 
--   **App Directory**
+- **App Directory**
 
-    The `app` directory is a newer addition to Next.js, introduced to enable more granular control over routing and component organization.
+  The `app` directory is a newer addition to Next.js, introduced to enable more granular control over routing and component organization.
 
 ### Key Differences
 
@@ -38,10 +38,10 @@ import useSWR from 'swr';
 const fetcher = (...args) => fetch(...args).then((res) => res.json());
 
 export default function App() {
-    const { data, error } = useSWR('/api/link', fetcher);
-    if (error) return <div>Failed to load</div>;
-    if (!data) return <div>Loading...</div>;
-    // Render the fetched data
+  const { data, error } = useSWR('/api/link', fetcher);
+  if (error) return <div>Failed to load</div>;
+  if (!data) return <div>Loading...</div>;
+  // Render the fetched data
 }
 ```
 
@@ -52,12 +52,12 @@ In SSR, data is fetched on the server for each request, and the HTML is generate
 ```javascript
 // (SSR) Server Side Render to fetch data
 export async function getServerSideProps() {
-    const data = await (await fetch('https://dummyjson.com/products?limit=10')).json();
-    return {
-        props: {
-            data,
-        },
-    };
+  const data = await (await fetch('https://dummyjson.com/products?limit=10')).json();
+  return {
+    props: {
+      data,
+    },
+  };
 }
 ```
 
@@ -72,21 +72,21 @@ In SSG, the HTML is generated at build time, and it can be statically served. Dy
 // app/users/[id]/page.js
 
 export async function getStaticPaths() {
-    const data = await (await fetch(`https://dummyjson.com/products`)).json();
-    const users = data.products.map((item) => item.id);
-    return {
-        paths: users.map((userId) => ({ params: { id: `${userId}` } })),
-        fallback: false,
-    };
+  const data = await (await fetch(`https://dummyjson.com/products`)).json();
+  const users = data.products.map((item) => item.id);
+  return {
+    paths: users.map((userId) => ({ params: { id: `${userId}` } })),
+    fallback: false,
+  };
 }
 
 export async function getStaticProps({ params }) {
-    const data = await (await fetch(`https://dummyjson.com/products/${params.id}`)).json();
-    return {
-        props: {
-            data,
-        },
-    };
+  const data = await (await fetch(`https://dummyjson.com/products/${params.id}`)).json();
+  return {
+    props: {
+      data,
+    },
+  };
 }
 ```
 
@@ -97,15 +97,15 @@ Next.js provides a built-in `Error` component to handle errors gracefully in the
 ```javascript
 import Error from 'next/error';
 export async function getStaticProps() {
-    const res = await fetch('/api/data');
-    const errorCode = res.ok ? false : res.status;
-    const data = await res.json();
-    return { props: { errorCode, data } };
+  const res = await fetch('/api/data');
+  const errorCode = res.ok ? false : res.status;
+  const data = await res.json();
+  return { props: { errorCode, data } };
 }
 
 export default function App({ errorCode, data }) {
-    if (errorCode) return <Error statusCode={errorCode} />;
-    return <div>Data {JSON.stringify(data)}</div>;
+  if (errorCode) return <Error statusCode={errorCode} />;
+  return <div>Data {JSON.stringify(data)}</div>;
 }
 ```
 
@@ -115,15 +115,15 @@ export default function App({ errorCode, data }) {
 
 ```javascript
 module.exports = {
-    images: {
-        remotePatterns: [
-            {
-                protocol: 'https',
-                hostname: 's3.amazonaws.com',
-                pathname: '/**',
-            },
-        ],
-    },
+  images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 's3.amazonaws.com',
+        pathname: '/**',
+      },
+    ],
+  },
 };
 ```
 
@@ -132,17 +132,11 @@ module.exports = {
 ```javascript
 'use client';
 const imageLoader = ({ src, width, quality }) => {
-    return `https://example.com/${src}?w=${width}&q=${quality || 75}`;
+  return `https://example.com/${src}?w=${width}&q=${quality || 75}`;
 };
 export default function Page() {
-    return (
-        <Image
-            loader={imageLoader}
-            src='me.png'
-            alt='Picture of the author'
-            width={500}
-            height={500}
-        />
-    );
+  return (
+    <Image loader={imageLoader} src='me.png' alt='Picture of the author' width={500} height={500} />
+  );
 }
 ```

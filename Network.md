@@ -16,87 +16,29 @@
 | **SSH**      | `Secure Shell`, a protocol used for securely accessing remote computers and systems over a network. It encrypts the connection to protect against attacks. | Yes            | `ssh user@example.com`            |
 
 ### How to Networks Work ? :
-- Network: A network refers to a collection of interconnected devices that can communicate and share resources.
 
-- Server: It can store files, host websites, manage user accounts, etc.
+- `Network:` A network refers to a collection of interconnected devices that can communicate and share resources.
 
-- Client: A client is a device or computer that requests services or resources from a server.
+- `Server:` It can store files, host websites, manage user accounts, etc.
 
-- Pocket: Small unit of data Transmitted.
+- `Client:` A client is a device or computer that requests services or resources from a server.
 
-- Router: A router is a networking device that forwards data packets between different networks.
+- `Pocket:` Small unit of data Transmitted.
 
-- IP Address (Internet Protocol): Unique identifier to each device.
+- `Router:` A router is a networking device that forwards data packets between different networks.
 
-- DNS (Domain Name System): It is translates human-readable domain names into IP addresses that computers can understand.
+- `IP Address (Internet Protocol):` Unique identifier to each device.
 
-- Protocol: A protocol is a set of rules and standards that governs how data is transmitted, received, and processed in a network.
+- `DNS (Domain Name System):` It is translates human-readable domain names into IP addresses that computers can understand.
+
+- `Protocol:` A protocol is a set of rules and standards that governs how data is transmitted, received, and processed in a network.
 
   Examples: include TCP/IP (Transmission Control Protocol/Internet Protocol) and HTTP (Hypertext Transfer Protocol).
 
-- Bandwidth: The maximum data transfer rate of a network or internet connection.
+- `Bandwidth:` The maximum data transfer rate of a network or internet connection.
 
-- LAN (Local Area Network): such as usedin a home, office, or school.
+- `LAN (Local Area Network):` such as usedin a home, office, or school.
 
-- WAN (Wide Area Network): often spanning multiple locations.
+- `WAN (Wide Area Network):` often spanning multiple locations.
 
-- VPN (Virtual Private Network): It provides privacy and encryption to ensure secure communication.
-
-### REST APIs ( Representational State Transfer)
-
-REST API is an architectural style for designing networked applications. It's a lightweight, flexible, and scalable way to communicate between systems, allowing data exchange and manipulation.
-
--   **HTTP Methods:**
-
-    -   GET (Retrieve resource)
-    -   POST (Create resource)
-    -   PUT (Update resource)
-    -   DELETE (Delete resource)
-    -   PATCH (Partial update resource)
-
--   **REST API Components:**
-
-    -   `Resource`: Identified by URI (Uniform Resource Identifier)
-    -   `Request`: Client sends HTTP request to server
-    -   `Response`: Server sends HTTP response to client
-    -   `Header`: Metadata about request/response (e.g., authentication, content type)
-    -   `Body`: Payload of request/response (e.g., JSON data)
-
--   **REST API Status Codes:**
-    -   `200` OK (successful request)
-    -   `404` Not Found (resource not found)
-    -   `401` Unauthorized (authentication failed)
-    -   `500` Internal Server Error (server error)
-
-### GraphQL (Graph Query Language)
-
-`GraphQL` is a query language for APIs (Application Programming Interfaces) that allows clients to specify exactly what data they need, reducing overhead and improving performance.
-
--   **Key Features:**
-
-    -   Declarative queries
-    -   Strong typing
-    -   Schema-driven development
-    -   Query optimization
-    -   Real-time updates
-
--   **GraphQL Query Components:**
-    -   Fields (specific data)
-    -   Types (data types)
-    -   Resolvers (functions retrieving data)
-    -   Queries (fetching data)
-    -   Mutations (modifying data)
-    -   Subscriptions (real-time updates)
-
-### GraphQL vs. REST:
-
-|                   | GraphQL          | REST                                     |
-| ----------------- | ---------------- | ---------------------------------------- |
-| Query structure   | Declarative      | Imperative                               |
-| Data retrieval    | Specific fields  | Entire resource                          |
-| API endpoints     | Single endpoint  | Multiple endpoints                       |
-| Data types        | Strongly typed   | Weakly typed                             |
-| Real-time updates | Native support   | WebSockets or polling                    |
-| Performance       | Fast             | Multiple network calls take up more time |
-| Web caching       | Uses web library | Inbuilt                                  |
-| File uploading    | No               | Yes                                      |
+- `VPN (Virtual Private Network):` It provides privacy and encryption to ensure secure communication.

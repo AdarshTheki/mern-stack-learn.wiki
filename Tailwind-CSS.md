@@ -16,8 +16,8 @@ npm install -D tailwindcss postcss autoprefixer
 npx tailwindcss init -p
 ```
 
--   Rename to tailwind.config.cjs, Auto following content
--   Add the Tailwind directives to your CSS
+- Rename to tailwind.config.cjs, Auto following content
+- Add the Tailwind directives to your CSS
 
 index.css
 
@@ -26,10 +26,11 @@ index.css
 @tailwind components;
 @tailwind utilities;
 ```
+
 #### Useful Tailwind Extensions
 
--   [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
--   [Tailwind Fold](https://marketplace.visualstudio.com/items?itemName=stivo.tailwind-fold)
+- [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
+- [Tailwind Fold](https://marketplace.visualstudio.com/items?itemName=stivo.tailwind-fold)
 
 ### Repeating Styles
 
@@ -37,9 +38,9 @@ index.css
 
 ```css
 @layer components {
-    .align-element {
-        @apply mx-auto max-w-7xl px-8;
-    }
+  .align-element {
+    @apply mx-auto max-w-7xl px-8;
+  }
 }
 ```
 

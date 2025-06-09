@@ -1,45 +1,45 @@
 ### Node:
 
--   Node.js is a runtime environment that allows you to run JavaScript code outside of a web browser.
--   It is built on Chrome's V8 JavaScript engine and provides an event-driven, non-blocking I/O model, making it lightweight and efficient, especially for building scalable network applications.
--   Node.js is commonly used for server-side programming to build web servers, APIs, and various types of backend services
+- Node.js is a runtime environment that allows you to run JavaScript code outside of a web browser.
+- It is built on Chrome's V8 JavaScript engine and provides an event-driven, non-blocking I/O model, making it lightweight and efficient, especially for building scalable network applications.
+- Node.js is commonly used for server-side programming to build web servers, APIs, and various types of backend services
 
 ### Type of Module:
 
 File base module (core module), Building base module (local machine), Third party module
 
--   **fs (file system)**
-    You can read files, write files, create directories, and manage file related operations. `fs.readFile` this file create asynchronously.
+- **fs (file system)**
+  You can read files, write files, create directories, and manage file related operations. `fs.readFile` this file create asynchronously.
 
 ```js
 const fs = require('fs');
 
 fs.readFile('./example.txt', 'utf8', (err, data) => {
-    if (err) {
-        console.log('error files', err.message);
-        return;
-    }
-    console.log('file content:', data);
+  if (err) {
+    console.log('error files', err.message);
+    return;
+  }
+  console.log('file content:', data);
 });
 
 fs.writeFile('example.txt', 'Hello content!', (err) => {
-    if (err) throw err.message;
-    console.log('File saved or updated!');
+  if (err) throw err.message;
+  console.log('File saved or updated!');
 });
 
 fs.appendFile('example.txt', 'This is my text.', (err) => {
-    if (err) throw err;
-    console.log('Content appended!');
+  if (err) throw err;
+  console.log('Content appended!');
 });
 
 fs.open('example2.txt', 'w', (err, file) => {
-    if (err) throw err;
-    console.log('File created or opened!');
+  if (err) throw err;
+  console.log('File created or opened!');
 });
 ```
 
--   **url (URLs Module)**:
-    It provides functionality for working with URLs
+- **url (URLs Module)**:
+  It provides functionality for working with URLs
 
 ```js
 const url = require('url');
@@ -53,8 +53,8 @@ console.log(parsedUrl.query); // { year: '2017', month: 'february' }
 console.log(parsedUrl.query.month); // 'february'
 ```
 
--   **path (Path Module)**
-    provides utilities for working with file and directory paths
+- **path (Path Module)**
+  provides utilities for working with file and directory paths
 
 ```js
 const path = require('path');
@@ -74,8 +74,8 @@ const normalizedPath = path.normalize('/Users/../Refsnes/demo_path.js');
 console.log(normalizedPath); // Output: '/Refsnes/demo_path.js'
 ```
 
--   **event (Event Module)**:
-    It allows you to create, fire, and listen for custom events.
+- **event (Event Module)**:
+  It allows you to create, fire, and listen for custom events.
 
 ```js
 const events = require('events');
@@ -84,7 +84,7 @@ const eventEmitter = new events.EventEmitter();
 
 // Create an event handler
 const myEventHandler = function () {
-    console.log('I hear a scream!');
+  console.log('I hear a scream!');
 };
 
 // Assign the event handler to the "scream" event
@@ -94,8 +94,8 @@ eventEmitter.on('scream', myEventHandler);
 eventEmitter.emit('scream');
 ```
 
--   **util (utils module):**
-    It provides utility functions that are helpful for various tasks.
+- **util (utils module):**
+  It provides utility functions that are helpful for various tasks.
 
 ```js
 const util = require('util');
@@ -109,16 +109,16 @@ console.log(result); // Output: "Congratulate Linus on his 6th birthday!"
 // util.promisify : Converts a callback-based function into a promise-based function.
 const readFileAsync = util.promisify(fs.readFile);
 readFileAsync('file.txt', 'utf8')
-    .then((data) => console.log(data))
-    .catch((err) => console.error(err));
+  .then((data) => console.log(data))
+  .catch((err) => console.error(err));
 
 // util.inspect(): Inspects an object and returns it as a string.
 const myObject = { name: 'John', age: 30 };
 console.log(util.inspect(myObject));
 ```
 
--   **crypto (crypto module):**
-    It provides essential cryptographic functionalities for securing data.
+- **crypto (crypto module):**
+  It provides essential cryptographic functionalities for securing data.
 
 ```js
 const crypto = require('crypto');
@@ -131,8 +131,8 @@ const randomToken = crypto.randomBytes(16).toString('hex');
 console.log('Random token:', randomToken);
 ```
 
--   **querystring module:**
-    It provides utilities for parsing and formatting URL query strings.
+- **querystring module:**
+  It provides utilities for parsing and formatting URL query strings.
 
 ```js
 const querystring = require('querystring');
@@ -146,8 +146,8 @@ const queryString = querystring.stringify(obj);
 console.log(queryString); // 'name=John&age=30'
 ```
 
--   **http (HTTP server) Also Create Own Custom Server**:
-    To create an HTTP server, handle requests, and send responses.
+- **http (HTTP server) Also Create Own Custom Server**:
+  To create an HTTP server, handle requests, and send responses.
 
 ```js
 const http = require('http');
@@ -156,22 +156,22 @@ const PORT = 4000;
 const hostname = 'localhost';
 
 const server = http.createServer((req, res, next) => {
-    if (req.url === '/') {
-        return res.end('Hello, Home Page!');
-    }
-    if (req.url === '/about') {
-        return res.end('<h1>About Page</h1>');
-    } else {
-        return res.end('<h1>404 Page Not found!</h1>');
-    }
+  if (req.url === '/') {
+    return res.end('Hello, Home Page!');
+  }
+  if (req.url === '/about') {
+    return res.end('<h1>About Page</h1>');
+  } else {
+    return res.end('<h1>404 Page Not found!</h1>');
+  }
 });
 
 server.listen(PORT, hostname, () => {
-    console.log(`Start http://localhost:${PORT}, HostName:${hostname}`);
+  console.log(`Start http://localhost:${PORT}, HostName:${hostname}`);
 });
 ```
 
--   **Stream in Nodejs**
+- **Stream in Nodejs**
 
 Node.js streams break data into smaller chunks for efficient processing, ideal for tasks like file operations and data transformations.
 
@@ -193,11 +193,11 @@ app.use(express.static('public'));
 app.use(cookieParser('Hellow my name is adarsh'));
 
 app.get('/', (req, res) => {
-    const userId = '123';
-    res.cookie('user_id', userId, { signed: true }).json({
-        userID: req.signedCookies,
-    });
-    // Note: used signedCookies, check to cookie in application user_id encoded
+  const userId = '123';
+  res.cookie('user_id', userId, { signed: true }).json({
+    userID: req.signedCookies,
+  });
+  // Note: used signedCookies, check to cookie in application user_id encoded
 });
 ```
 
@@ -210,14 +210,14 @@ const secretKey = 'my-secret-key'; // Keep this secret!
 
 // Middleware to verify JWT
 const authenticate = (req, res, next) => {
-    const token = req?.cookies?.userId;
-    try {
-        const decoded = jwt.verify(token, secretKey);
-        req.user = decoded; // Attach user info to request
-        next();
-    } catch (error) {
-        res.status(401).json({ message: 'Unauthorized' });
-    }
+  const token = req?.cookies?.userId;
+  try {
+    const decoded = jwt.verify(token, secretKey);
+    req.user = decoded; // Attach user info to request
+    next();
+  } catch (error) {
+    res.status(401).json({ message: 'Unauthorized' });
+  }
 };
 
 // Generate JWT during login
