@@ -1,4 +1,4 @@
-### 🟢 WordPress Fast-Track Learning (2–4 weeks plan)
+### WordPress Fast-Track Learning (2–4 weeks plan)
 
 #### 1. Basics (2–3 days)
 
@@ -59,7 +59,7 @@
 
 ---
 
-#### 7. 🟡 Bonus (Optional but Useful)
+#### 7. Bonus (Optional but Useful)
 
 - Elementor Pro advanced widgets
 - Multilingual site setup (Polylang, WPML)
@@ -68,7 +68,7 @@
 ---
 
 
-### 🔧 MERN Core Polish
+### MERN Core Polish
 
 #### 1. **Strong Fundamentals Revise Karo**
 
@@ -109,7 +109,7 @@
 
 ### WordPress + MERN in combined roadmap
 
-#### 🟢 Phase 1: Short-term (0–6 months) → WordPress Skills
+#### Phase 1: Short-term (0–6 months) → WordPress Skills
 
 🎯 Goal: Local job / freelance project start karna
 
@@ -137,7 +137,7 @@
 
 ---
 
-#### 🟡 Phase 2: Parallel Growth (6–12 months) → MERN + Integration
+#### Phase 2: Parallel Growth (6–12 months) → MERN + Integration
 
 🎯 Goal: Apne MERN skills ko waste na hone dena
 
@@ -155,7 +155,7 @@
 
 ---
 
-#### 🔴 Phase 3: Long-term (1–3 years) → Advanced Tech + Remote Jobs
+#### Phase 3: Long-term (1–3 years) → Advanced Tech + Remote Jobs
 
 🎯 Goal: Big company job / high paying remote work
 
